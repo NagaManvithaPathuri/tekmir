@@ -1,0 +1,11 @@
+Case ID,Age,Injury,Medical Evidence,Jurisdiction Risk
+CASE001,57,Cardiotoxicity,TRUE,Medium
+CASE002,42,Hair Loss,FALSE,High
+CASE003,66,Liver Toxicity,TRUE,Low
+CASE004,35,Nausea,FALSE,Medium
+CASE005,72,Liver Toxicity,FALSE,High
+CASE006,50,Cardiotoxicity,TRUE,Low
+CASE007,63,Hair Loss,TRUE,Medium
+CASE008,29,Nausea,TRUE,Low
+CASE009,60,Liver Toxicity,FALSE,Medium
+CASE010,48,Cardiotoxicity,FALSE,High
